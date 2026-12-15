@@ -11,7 +11,7 @@ PostgreSQL with pgvector (Neon)
 - Adjustable similarity threshold
 - Add new documents from the web page
 
-## Setup (Windows)
+## Setup
 1. `python -m venv venv`
 2. `venv\Scripts\activate`
 3. `pip install -r requirements.txt`
@@ -19,3 +19,14 @@ PostgreSQL with pgvector (Neon)
 5. Run `schema.sql` in the Neon SQL Editor
 6. `python load_data.py`
 7. `streamlit run app.py --server.address localhost`
+
+## Screenshots
+
+### Semantic search
+![Search results](screens/Screen1.png)
+
+![Search results](screens/Screen2.png)
+
+![Search results](screens/Screen3.png)
+
+![Search results](screens/Screen4.png)
